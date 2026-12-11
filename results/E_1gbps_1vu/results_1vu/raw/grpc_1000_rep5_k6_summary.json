@@ -1,0 +1,74 @@
+{
+    "root_group": {
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+                "status é OK": {
+                    "path": "::status é OK",
+                    "id": "95d95bafcf9fb306fffc6abef5732adc",
+                    "passes": 448,
+                    "fails": 0,
+                    "name": "status é OK"
+                },
+                "totalCount bate com o size solicitado": {
+                    "id": "c8821b14f03712b6abc43c98f7e99f8b",
+                    "passes": 448,
+                    "fails": 0,
+                    "name": "totalCount bate com o size solicitado",
+                    "path": "::totalCount bate com o size solicitado"
+                }
+            },
+        "name": ""
+    },
+    "metrics": {
+        "grpc_req_duration": {
+            "p(99)": 35.18141644,
+            "avg": 28.43291043973212,
+            "min": 12.4531,
+            "med": 30.134801,
+            "max": 35.822864,
+            "p(90)": 33.5838995,
+            "p(95)": 34.1873532
+        },
+        "data_sent": {
+            "count": 53635,
+            "rate": 1784.7301671296907
+        },
+        "data_received": {
+            "rate": 2887436.7566677444,
+            "count": 86773717
+        },
+        "iteration_duration": {
+            "p(90)": 80.8256172,
+            "p(95)": 81.742665,
+            "p(99)": 83.72279152,
+            "avg": 67.05505043750006,
+            "min": 22.684957,
+            "med": 72.8585415,
+            "max": 86.037718
+        },
+        "iterations": {
+            "rate": 14.907413347144615,
+            "count": 448
+        },
+        "vus": {
+            "value": 1,
+            "min": 1,
+            "max": 1
+        },
+        "vus_max": {
+            "value": 1,
+            "min": 1,
+            "max": 1
+        },
+        "checks": {
+            "passes": 896,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        }
+    }
+}

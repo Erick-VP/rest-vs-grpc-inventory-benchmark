@@ -1,0 +1,74 @@
+{
+    "metrics": {
+        "data_received": {
+            "count": 379303597,
+            "rate": 10836975.65814346
+        },
+        "iteration_duration": {
+            "min": 11185.521932,
+            "med": 20861.559317,
+            "max": 22199.839815,
+            "p(90)": 22185.82978,
+            "p(95)": 22195.20624905,
+            "p(99)": 22198.913101809998,
+            "avg": 17978.03953542857
+        },
+        "iterations": {
+            "count": 14,
+            "rate": 0.39999003545966494
+        },
+        "checks": {
+            "passes": 28,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "vus": {
+            "value": 7,
+            "min": 7,
+            "max": 10
+        },
+        "vus_max": {
+            "value": 10,
+            "min": 10,
+            "max": 10
+        },
+        "grpc_req_duration": {
+            "med": 18635.3762285,
+            "max": 20096.909371,
+            "p(90)": 20053.7925503,
+            "p(95)": 20074.10143455,
+            "p(99)": 20092.34778371,
+            "avg": 16205.960569785717,
+            "min": 9256.986102
+        },
+        "data_sent": {
+            "count": 197026,
+            "rate": 5629.174051891139
+        }
+    },
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+                "status é OK": {
+                    "name": "status é OK",
+                    "path": "::status é OK",
+                    "id": "95d95bafcf9fb306fffc6abef5732adc",
+                    "passes": 14,
+                    "fails": 0
+                },
+                "totalCount bate com o size solicitado": {
+                    "path": "::totalCount bate com o size solicitado",
+                    "id": "c8821b14f03712b6abc43c98f7e99f8b",
+                    "passes": 14,
+                    "fails": 0,
+                    "name": "totalCount bate com o size solicitado"
+                }
+            }
+    }
+}

@@ -1,0 +1,74 @@
+{
+    "metrics": {
+        "checks": {
+            "passes": 366,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "vus": {
+            "value": 4,
+            "min": 4,
+            "max": 10
+        },
+        "vus_max": {
+            "value": 10,
+            "min": 10,
+            "max": 10
+        },
+        "grpc_req_duration": {
+            "min": 461.243042,
+            "med": 1523.484743,
+            "max": 2292.781584,
+            "p(90)": 2103.1127447999997,
+            "p(95)": 2189.8845397,
+            "p(99)": 2250.14760366,
+            "avg": 1523.8499855464474
+        },
+        "data_sent": {
+            "count": 159691,
+            "rate": 5136.453404666526
+        },
+        "data_received": {
+            "count": 354869853,
+            "rate": 11414371.909846889
+        },
+        "iteration_duration": {
+            "p(95)": 2384.0666862000003,
+            "p(99)": 2468.7842565200003,
+            "avg": 1685.6864730109278,
+            "min": 561.191216,
+            "med": 1696.954194,
+            "max": 2500.709424,
+            "p(90)": 2327.9802634000002
+        },
+        "iterations": {
+            "count": 183,
+            "rate": 5.886186278838346
+        }
+    },
+    "root_group": {
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+                "status é OK": {
+                    "name": "status é OK",
+                    "path": "::status é OK",
+                    "id": "95d95bafcf9fb306fffc6abef5732adc",
+                    "passes": 183,
+                    "fails": 0
+                },
+                "totalCount bate com o size solicitado": {
+                    "name": "totalCount bate com o size solicitado",
+                    "path": "::totalCount bate com o size solicitado",
+                    "id": "c8821b14f03712b6abc43c98f7e99f8b",
+                    "passes": 183,
+                    "fails": 0
+                }
+            },
+        "name": "",
+        "path": ""
+    }
+}

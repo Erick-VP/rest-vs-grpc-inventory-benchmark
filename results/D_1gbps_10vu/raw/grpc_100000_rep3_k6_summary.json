@@ -1,0 +1,74 @@
+{
+    "root_group": {
+        "checks": {
+            "status é OK": {
+                "fails": 0,
+                "name": "status é OK",
+                "path": "::status é OK",
+                "id": "95d95bafcf9fb306fffc6abef5732adc",
+                "passes": 69
+            },
+            "totalCount bate com o size solicitado": {
+                "passes": 69,
+                "fails": 0,
+                "name": "totalCount bate com o size solicitado",
+                "path": "::totalCount bate com o size solicitado",
+                "id": "c8821b14f03712b6abc43c98f7e99f8b"
+            }
+        },
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {}
+    },
+    "metrics": {
+        "iterations": {
+            "count": 69,
+            "rate": 2.1317349243298804
+        },
+        "checks": {
+            "passes": 138,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "vus": {
+            "min": 2,
+            "max": 10,
+            "value": 2
+        },
+        "vus_max": {
+            "value": 10,
+            "min": 10,
+            "max": 10
+        },
+        "grpc_req_duration": {
+            "p(90)": 3266.8195702000003,
+            "p(95)": 3838.2585085999976,
+            "p(99)": 4867.208149639992,
+            "avg": 2228.1566129130433,
+            "min": 1292.348025,
+            "med": 1926.960574,
+            "max": 5635.690074
+        },
+        "data_sent": {
+            "count": 121376,
+            "rate": 3749.876205441501
+        },
+        "data_received": {
+            "count": 1337142121,
+            "rate": 41310616.784467116
+        },
+        "iteration_duration": {
+            "min": 2827.030815,
+            "med": 4218.501827,
+            "max": 7029.806445,
+            "p(90)": 6058.9931218,
+            "p(95)": 6415.9825174,
+            "p(99)": 6822.5102769199975,
+            "avg": 4518.632144173915
+        }
+    }
+}

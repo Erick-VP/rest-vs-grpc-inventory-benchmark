@@ -1,0 +1,74 @@
+{
+    "root_group": {
+        "checks": {
+            "status é OK": {
+                "name": "status é OK",
+                "path": "::status é OK",
+                "id": "95d95bafcf9fb306fffc6abef5732adc",
+                "passes": 26,
+                "fails": 0
+            },
+            "totalCount bate com o size solicitado": {
+                "name": "totalCount bate com o size solicitado",
+                "path": "::totalCount bate com o size solicitado",
+                "id": "c8821b14f03712b6abc43c98f7e99f8b",
+                "passes": 26,
+                "fails": 0
+            }
+        },
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {}
+    },
+    "metrics": {
+        "data_sent": {
+            "count": 31255,
+            "rate": 1040.333440432768
+        },
+        "data_received": {
+            "count": 251897902,
+            "rate": 8384508.431465564
+        },
+        "iteration_duration": {
+            "p(90)": 1189.8132970000001,
+            "p(95)": 1194.53783675,
+            "p(99)": 1203.20247675,
+            "avg": 1155.4913516153847,
+            "min": 1099.257187,
+            "med": 1159.290861,
+            "max": 1205.74724
+        },
+        "iterations": {
+            "count": 26,
+            "rate": 0.8654189554071978
+        },
+        "checks": {
+            "fails": 0,
+            "passes": 52,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "grpc_req_duration": {
+            "avg": 657.8768515384617,
+            "min": 605.781347,
+            "med": 662.242665,
+            "max": 698.65315,
+            "p(90)": 691.0566945,
+            "p(95)": 695.7176469999999,
+            "p(99)": 698.258021
+        },
+        "vus": {
+            "value": 1,
+            "min": 1,
+            "max": 1
+        },
+        "vus_max": {
+            "max": 1,
+            "value": 1,
+            "min": 1
+        }
+    }
+}

@@ -1,0 +1,74 @@
+{
+    "root_group": {
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+                "status é OK": {
+                    "passes": 14,
+                    "fails": 0,
+                    "name": "status é OK",
+                    "path": "::status é OK",
+                    "id": "95d95bafcf9fb306fffc6abef5732adc"
+                },
+                "totalCount bate com o size solicitado": {
+                    "id": "c8821b14f03712b6abc43c98f7e99f8b",
+                    "passes": 14,
+                    "fails": 0,
+                    "name": "totalCount bate com o size solicitado",
+                    "path": "::totalCount bate com o size solicitado"
+                }
+            },
+        "name": "",
+        "path": ""
+    },
+    "metrics": {
+        "iteration_duration": {
+            "p(99)": 2244.57203267,
+            "avg": 2210.476673642857,
+            "min": 2119.41757,
+            "med": 2222.0029155,
+            "max": 2244.638871,
+            "p(90)": 2243.2085297,
+            "p(95)": 2244.3046793500002
+        },
+        "iterations": {
+            "count": 14,
+            "rate": 0.452386519854921
+        },
+        "checks": {
+            "passes": 28,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "vus": {
+            "value": 1,
+            "min": 1,
+            "max": 1
+        },
+        "vus_max": {
+            "value": 1,
+            "min": 1,
+            "max": 1
+        },
+        "grpc_req_duration": {
+            "max": 1256.489666,
+            "p(90)": 1251.6166846,
+            "p(95)": 1255.50389355,
+            "p(99)": 1256.29251151,
+            "avg": 1226.509965285714,
+            "min": 1153.349375,
+            "med": 1241.4010465000001
+        },
+        "data_sent": {
+            "count": 26814,
+            "rate": 866.4494388135608
+        },
+        "data_received": {
+            "count": 271301515,
+            "rate": 8766653.443015546
+        }
+    }
+}

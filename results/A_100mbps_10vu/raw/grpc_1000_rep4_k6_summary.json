@@ -1,0 +1,74 @@
+{
+    "metrics": {
+        "grpc_req_duration": {
+            "p(99)": 236.0423625,
+            "avg": 142.11660189122057,
+            "min": 33.852633,
+            "med": 128.160796,
+            "max": 256.879814,
+            "p(90)": 219.437709,
+            "p(95)": 227.75853
+        },
+        "data_sent": {
+            "count": 280617,
+            "rate": 9311.362421960697
+        },
+        "data_received": {
+            "count": 350816328,
+            "rate": 11640698.794262068
+        },
+        "iteration_duration": {
+            "avg": 165.952193771949,
+            "min": 45.731342,
+            "med": 152.729364,
+            "max": 300.383432,
+            "p(90)": 243.155446,
+            "p(95)": 251.748382,
+            "p(99)": 264.75976550000007
+        },
+        "iterations": {
+            "rate": 60.092144617649055,
+            "count": 1811
+        },
+        "vus": {
+            "value": 10,
+            "min": 10,
+            "max": 10
+        },
+        "vus_max": {
+            "min": 10,
+            "max": 10,
+            "value": 10
+        },
+        "checks": {
+            "passes": 3622,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        }
+    },
+    "root_group": {
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+                "status é OK": {
+                    "name": "status é OK",
+                    "path": "::status é OK",
+                    "id": "95d95bafcf9fb306fffc6abef5732adc",
+                    "passes": 1811,
+                    "fails": 0
+                },
+                "totalCount bate com o size solicitado": {
+                    "name": "totalCount bate com o size solicitado",
+                    "path": "::totalCount bate com o size solicitado",
+                    "id": "c8821b14f03712b6abc43c98f7e99f8b",
+                    "passes": 1811,
+                    "fails": 0
+                }
+            },
+        "name": "",
+        "path": ""
+    }
+}

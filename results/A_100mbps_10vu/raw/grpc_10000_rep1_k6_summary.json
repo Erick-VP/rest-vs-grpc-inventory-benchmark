@@ -1,0 +1,74 @@
+{
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+                "status é OK": {
+                    "name": "status é OK",
+                    "path": "::status é OK",
+                    "id": "95d95bafcf9fb306fffc6abef5732adc",
+                    "passes": 182,
+                    "fails": 0
+                },
+                "totalCount bate com o size solicitado": {
+                    "name": "totalCount bate com o size solicitado",
+                    "path": "::totalCount bate com o size solicitado",
+                    "id": "c8821b14f03712b6abc43c98f7e99f8b",
+                    "passes": 182,
+                    "fails": 0
+                }
+            }
+    },
+    "metrics": {
+        "data_received": {
+            "rate": 11477030.420273045,
+            "count": 352935505
+        },
+        "iteration_duration": {
+            "p(95)": 2051.5025341,
+            "p(99)": 2115.21024261,
+            "avg": 1678.5914319890119,
+            "min": 519.932327,
+            "med": 1803.5425315,
+            "max": 2123.85414,
+            "p(90)": 1983.9490164000001
+        },
+        "iterations": {
+            "count": 182,
+            "rate": 5.918417124085304
+        },
+        "checks": {
+            "passes": 364,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "vus": {
+            "value": 10,
+            "min": 10,
+            "max": 10
+        },
+        "vus_max": {
+            "value": 10,
+            "min": 10,
+            "max": 10
+        },
+        "grpc_req_duration": {
+            "avg": 1523.7548981758252,
+            "min": 426.854804,
+            "med": 1650.897006,
+            "max": 1889.342849,
+            "p(90)": 1792.112558,
+            "p(95)": 1852.8413255499997,
+            "p(99)": 1881.59260324
+        },
+        "data_sent": {
+            "count": 187789,
+            "rate": 6106.668314916786
+        }
+    }
+}

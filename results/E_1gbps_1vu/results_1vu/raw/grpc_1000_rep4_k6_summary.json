@@ -1,0 +1,74 @@
+{
+    "metrics": {
+        "data_received": {
+            "count": 86773700,
+            "rate": 2888559.451525404
+        },
+        "iteration_duration": {
+            "p(95)": 82.30563895,
+            "p(99)": 84.34172604,
+            "avg": 67.02855111160711,
+            "min": 24.090346,
+            "med": 73.240805,
+            "max": 87.721732,
+            "p(90)": 81.3229218
+        },
+        "iterations": {
+            "rate": 14.91321257804359,
+            "count": 448
+        },
+        "vus": {
+            "value": 1,
+            "min": 1,
+            "max": 1
+        },
+        "vus_max": {
+            "value": 1,
+            "min": 1,
+            "max": 1
+        },
+        "checks": {
+            "passes": 896,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "grpc_req_duration": {
+            "p(99)": 35.21812164999999,
+            "avg": 28.43715027678571,
+            "min": 12.27586,
+            "med": 30.314281,
+            "max": 35.849874,
+            "p(90)": 33.7999815,
+            "p(95)": 34.4740908
+        },
+        "data_sent": {
+            "count": 53601,
+            "rate": 1784.2926504368627
+        }
+    },
+    "root_group": {
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+                "status é OK": {
+                    "passes": 448,
+                    "fails": 0,
+                    "name": "status é OK",
+                    "path": "::status é OK",
+                    "id": "95d95bafcf9fb306fffc6abef5732adc"
+                },
+                "totalCount bate com o size solicitado": {
+                    "passes": 448,
+                    "fails": 0,
+                    "name": "totalCount bate com o size solicitado",
+                    "path": "::totalCount bate com o size solicitado",
+                    "id": "c8821b14f03712b6abc43c98f7e99f8b"
+                }
+            },
+        "name": ""
+    }
+}

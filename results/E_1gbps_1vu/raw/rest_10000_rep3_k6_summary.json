@@ -1,0 +1,156 @@
+{
+    "metrics": {
+        "http_req_waiting": {
+            "p(95)": 64.594002,
+            "p(99)": 66.0793085,
+            "avg": 61.93974920779218,
+            "min": 58.724843,
+            "med": 61.652461,
+            "max": 68.113731,
+            "p(90)": 64.099368
+        },
+        "http_req_duration": {
+            "p(95)": 104.996584,
+            "p(99)": 110.76812449999998,
+            "avg": 97.79534745887445,
+            "min": 93.287471,
+            "med": 97.018074,
+            "max": 113.690677,
+            "p(90)": 100.932744
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 231,
+            "thresholds": {
+                "rate==0": false
+            },
+            "value": 0
+        },
+        "http_req_connecting": {
+            "p(99)": 0,
+            "avg": 0.0036454545454545455,
+            "min": 0,
+            "med": 0,
+            "max": 0.8421,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "http_req_sending": {
+            "med": 0.046299,
+            "max": 0.08765,
+            "p(90)": 0.05987,
+            "p(95)": 0.0622695,
+            "p(99)": 0.0729444,
+            "avg": 0.04176394372294374,
+            "min": 0.009466
+        },
+        "data_sent": {
+            "count": 23100,
+            "rate": 767.545854972508
+        },
+        "data_received": {
+            "count": 911193129,
+            "rate": 30276299.10144501
+        },
+        "iteration_duration": {
+            "avg": 130.25195815584425,
+            "min": 101.351753,
+            "med": 131.926075,
+            "max": 151.944991,
+            "p(90)": 141.343115,
+            "p(95)": 144.577034,
+            "p(99)": 147.5638606
+        },
+        "vus": {
+            "value": 1,
+            "min": 1,
+            "max": 1
+        },
+        "http_req_receiving": {
+            "med": 34.589581,
+            "max": 48.475792,
+            "p(90)": 38.496574,
+            "p(95)": 43.824712000000005,
+            "p(99)": 48.0670703,
+            "avg": 35.81383430735931,
+            "min": 33.944684
+        },
+        "iterations": {
+            "count": 231,
+            "rate": 7.6754585497250805
+        },
+        "http_reqs": {
+            "count": 231,
+            "rate": 7.6754585497250805
+        },
+        "http_req_blocked": {
+            "max": 0.882662,
+            "p(90)": 0.01346,
+            "p(95)": 0.014018,
+            "p(99)": 0.029479199999999973,
+            "avg": 0.014797844155844156,
+            "min": 0.003646,
+            "med": 0.012138
+        },
+        "vus_max": {
+            "value": 1,
+            "min": 1,
+            "max": 1
+        },
+        "checks": {
+            "passes": 693,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "http_req_duration{expected_response:true}": {
+            "p(95)": 104.996584,
+            "p(99)": 110.76812449999998,
+            "avg": 97.79534745887445,
+            "min": 93.287471,
+            "med": 97.018074,
+            "max": 113.690677,
+            "p(90)": 100.932744
+        },
+        "http_req_tls_handshaking": {
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0,
+            "p(95)": 0,
+            "p(99)": 0,
+            "avg": 0
+        }
+    },
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+                "status é 200": {
+                    "path": "::status é 200",
+                    "id": "b16e99ca05db78d0783cae331c9a2805",
+                    "passes": 231,
+                    "fails": 0,
+                    "name": "status é 200"
+                },
+                "content-type é application/json": {
+                    "name": "content-type é application/json",
+                    "path": "::content-type é application/json",
+                    "id": "7ef799ebfbdd7f2e6b0b8c58688bfa0e",
+                    "passes": 231,
+                    "fails": 0
+                },
+                "total_count bate com o size solicitado": {
+                    "name": "total_count bate com o size solicitado",
+                    "path": "::total_count bate com o size solicitado",
+                    "id": "27a8e06fcc3184aba6197f5fe8a92870",
+                    "passes": 231,
+                    "fails": 0
+                }
+            }
+    }
+}

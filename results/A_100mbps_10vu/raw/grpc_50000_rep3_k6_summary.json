@@ -1,0 +1,74 @@
+{
+    "metrics": {
+        "iterations": {
+            "count": 38,
+            "rate": 1.1441184429088522
+        },
+        "checks": {
+            "passes": 76,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "vus": {
+            "max": 10,
+            "value": 2,
+            "min": 2
+        },
+        "vus_max": {
+            "value": 10,
+            "min": 10,
+            "max": 10
+        },
+        "grpc_req_duration": {
+            "avg": 7698.941814026312,
+            "min": 2297.315646,
+            "med": 9036.7674205,
+            "max": 10779.879535,
+            "p(90)": 10506.2022536,
+            "p(95)": 10646.36386345,
+            "p(99)": 10772.29421088
+        },
+        "data_sent": {
+            "count": 173918,
+            "rate": 5236.389246153204
+        },
+        "data_received": {
+            "count": 368228611,
+            "rate": 11086766.975047616
+        },
+        "iteration_duration": {
+            "p(95)": 11785.000445950001,
+            "p(99)": 11810.2000235,
+            "avg": 8450.315578763155,
+            "min": 2844.216563,
+            "med": 9538.501477000002,
+            "max": 11815.599304,
+            "p(90)": 11758.383415999999
+        }
+    },
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+                "status é OK": {
+                    "fails": 0,
+                    "name": "status é OK",
+                    "path": "::status é OK",
+                    "id": "95d95bafcf9fb306fffc6abef5732adc",
+                    "passes": 38
+                },
+                "totalCount bate com o size solicitado": {
+                    "name": "totalCount bate com o size solicitado",
+                    "path": "::totalCount bate com o size solicitado",
+                    "id": "c8821b14f03712b6abc43c98f7e99f8b",
+                    "passes": 38,
+                    "fails": 0
+                }
+            }
+    }
+}

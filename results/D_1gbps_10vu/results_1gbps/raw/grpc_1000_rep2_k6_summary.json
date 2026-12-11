@@ -1,0 +1,74 @@
+{
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+                "status é OK": {
+                    "name": "status é OK",
+                    "path": "::status é OK",
+                    "id": "95d95bafcf9fb306fffc6abef5732adc",
+                    "passes": 6352,
+                    "fails": 0
+                },
+                "totalCount bate com o size solicitado": {
+                    "id": "c8821b14f03712b6abc43c98f7e99f8b",
+                    "passes": 6352,
+                    "fails": 0,
+                    "name": "totalCount bate com o size solicitado",
+                    "path": "::totalCount bate com o size solicitado"
+                }
+            }
+    },
+    "metrics": {
+        "data_sent": {
+            "count": 757164,
+            "rate": 25201.07535525144
+        },
+        "data_received": {
+            "count": 1230306124,
+            "rate": 40948905.83935755
+        },
+        "iteration_duration": {
+            "med": 46.736766,
+            "max": 89.407087,
+            "p(90)": 54.94790900000002,
+            "p(95)": 57.854024,
+            "p(99)": 63.69479962999997,
+            "avg": 47.261218886807285,
+            "min": 27.246724
+        },
+        "iterations": {
+            "count": 6352,
+            "rate": 211.41685375500833
+        },
+        "vus": {
+            "value": 10,
+            "min": 10,
+            "max": 10
+        },
+        "vus_max": {
+            "value": 10,
+            "min": 10,
+            "max": 10
+        },
+        "checks": {
+            "passes": 12704,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "grpc_req_duration": {
+            "p(99)": 38.30965551,
+            "avg": 23.453018527235596,
+            "min": 12.687843,
+            "med": 22.729459,
+            "max": 57.882336,
+            "p(90)": 29.51958590000001,
+            "p(95)": 31.918516249999993
+        }
+    }
+}

@@ -1,0 +1,74 @@
+{
+    "metrics": {
+        "data_sent": {
+            "count": 105981,
+            "rate": 3208.881287177299
+        },
+        "data_received": {
+            "count": 1395271151,
+            "rate": 42245869.41982272
+        },
+        "iteration_duration": {
+            "p(95)": 5848.5595656000005,
+            "p(99)": 6363.0585574500055,
+            "avg": 4440.299989319446,
+            "min": 2982.101104,
+            "med": 4254.3877485,
+            "max": 7032.199339,
+            "p(90)": 5635.4378249
+        },
+        "iterations": {
+            "count": 72,
+            "rate": 2.18000823427563
+        },
+        "checks": {
+            "passes": 144,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "vus": {
+            "value": 2,
+            "min": 2,
+            "max": 10
+        },
+        "vus_max": {
+            "max": 10,
+            "value": 10,
+            "min": 10
+        },
+        "grpc_req_duration": {
+            "p(90)": 3199.8871781999997,
+            "p(95)": 3373.5393208000005,
+            "p(99)": 4667.747377510011,
+            "avg": 2196.1318293333334,
+            "min": 1360.374909,
+            "med": 1975.0612875000002,
+            "max": 5859.530884
+        }
+    },
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+                "status é OK": {
+                    "fails": 0,
+                    "name": "status é OK",
+                    "path": "::status é OK",
+                    "id": "95d95bafcf9fb306fffc6abef5732adc",
+                    "passes": 72
+                },
+                "totalCount bate com o size solicitado": {
+                    "fails": 0,
+                    "name": "totalCount bate com o size solicitado",
+                    "path": "::totalCount bate com o size solicitado",
+                    "id": "c8821b14f03712b6abc43c98f7e99f8b",
+                    "passes": 72
+                }
+            }
+    }
+}

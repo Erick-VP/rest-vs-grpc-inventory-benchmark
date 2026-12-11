@@ -1,0 +1,74 @@
+{
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+                "status é OK": {
+                    "name": "status é OK",
+                    "path": "::status é OK",
+                    "id": "95d95bafcf9fb306fffc6abef5732adc",
+                    "passes": 71,
+                    "fails": 0
+                },
+                "totalCount bate com o size solicitado": {
+                    "fails": 0,
+                    "name": "totalCount bate com o size solicitado",
+                    "path": "::totalCount bate com o size solicitado",
+                    "id": "c8821b14f03712b6abc43c98f7e99f8b",
+                    "passes": 71
+                }
+            }
+    },
+    "metrics": {
+        "data_sent": {
+            "count": 86862,
+            "rate": 2666.437595379208
+        },
+        "data_received": {
+            "count": 1375887843,
+            "rate": 42236180.05112022
+        },
+        "iteration_duration": {
+            "med": 4300.044702,
+            "max": 7294.36138,
+            "p(90)": 4965.513444,
+            "p(95)": 5573.973288,
+            "p(99)": 7270.2099107,
+            "avg": 4432.637039830987,
+            "min": 2633.021468
+        },
+        "iterations": {
+            "count": 71,
+            "rate": 2.179515429899424
+        },
+        "checks": {
+            "passes": 142,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "vus": {
+            "value": 3,
+            "min": 3,
+            "max": 10
+        },
+        "vus_max": {
+            "max": 10,
+            "value": 10,
+            "min": 10
+        },
+        "grpc_req_duration": {
+            "min": 1439.763369,
+            "med": 1954.395672,
+            "max": 5519.866829,
+            "p(90)": 2635.597118,
+            "p(95)": 3390.5316329999996,
+            "p(99)": 5272.126584499999,
+            "avg": 2127.1274225774664
+        }
+    }
+}

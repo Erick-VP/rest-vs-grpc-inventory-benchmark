@@ -1,0 +1,74 @@
+{
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+                "status é OK": {
+                    "name": "status é OK",
+                    "path": "::status é OK",
+                    "id": "95d95bafcf9fb306fffc6abef5732adc",
+                    "passes": 12,
+                    "fails": 0
+                },
+                "totalCount bate com o size solicitado": {
+                    "path": "::totalCount bate com o size solicitado",
+                    "id": "c8821b14f03712b6abc43c98f7e99f8b",
+                    "passes": 12,
+                    "fails": 0,
+                    "name": "totalCount bate com o size solicitado"
+                }
+            }
+    },
+    "metrics": {
+        "checks": {
+            "passes": 24,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "vus": {
+            "min": 8,
+            "max": 10,
+            "value": 8
+        },
+        "vus_max": {
+            "value": 10,
+            "min": 10,
+            "max": 10
+        },
+        "grpc_req_duration": {
+            "p(99)": 18730.779584760003,
+            "avg": 16645.636680214287,
+            "min": 10603.795977,
+            "med": 17437.500882499997,
+            "max": 18735.128013,
+            "p(90)": 18688.7356137,
+            "p(95)": 18713.3858718
+        },
+        "data_sent": {
+            "count": 198063,
+            "rate": 5597.647454010436
+        },
+        "data_received": {
+            "count": 370136402,
+            "rate": 10460778.077136485
+        },
+        "iteration_duration": {
+            "med": 20500.612258499998,
+            "max": 20976.184096,
+            "p(90)": 20874.5413005,
+            "p(95)": 20920.605348600002,
+            "p(99)": 20965.06834652,
+            "avg": 19198.82465141667,
+            "min": 11623.753246
+        },
+        "iterations": {
+            "count": 12,
+            "rate": 0.33914345156907266
+        }
+    }
+}

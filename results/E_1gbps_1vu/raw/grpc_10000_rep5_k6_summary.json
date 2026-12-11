@@ -1,0 +1,74 @@
+{
+    "root_group": {
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+                "status é OK": {
+                    "name": "status é OK",
+                    "path": "::status é OK",
+                    "id": "95d95bafcf9fb306fffc6abef5732adc",
+                    "passes": 101,
+                    "fails": 0
+                },
+                "totalCount bate com o size solicitado": {
+                    "id": "c8821b14f03712b6abc43c98f7e99f8b",
+                    "passes": 101,
+                    "fails": 0,
+                    "name": "totalCount bate com o size solicitado",
+                    "path": "::totalCount bate com o size solicitado"
+                }
+            },
+        "name": "",
+        "path": ""
+    },
+    "metrics": {
+        "iterations": {
+            "rate": 3.349430033806978,
+            "count": 101
+        },
+        "vus": {
+            "min": 1,
+            "max": 1,
+            "value": 1
+        },
+        "vus_max": {
+            "value": 1,
+            "min": 1,
+            "max": 1
+        },
+        "checks": {
+            "passes": 202,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "grpc_req_duration": {
+            "min": 115.96693,
+            "med": 159.51834,
+            "max": 260.820456,
+            "p(90)": 192.194565,
+            "p(95)": 200.376336,
+            "p(99)": 206.745662,
+            "avg": 160.0560570891089
+        },
+        "data_sent": {
+            "count": 26725,
+            "rate": 886.2724520147673
+        },
+        "data_received": {
+            "count": 195818126,
+            "rate": 6493852.597902962
+        },
+        "iteration_duration": {
+            "p(95)": 360.84208,
+            "p(99)": 417.621393,
+            "avg": 298.5447055742574,
+            "min": 226.026058,
+            "med": 296.295082,
+            "max": 447.348587,
+            "p(90)": 354.227622
+        }
+    }
+}

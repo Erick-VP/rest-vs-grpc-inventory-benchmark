@@ -1,0 +1,74 @@
+{
+    "metrics": {
+        "data_received": {
+            "count": 1375887737,
+            "rate": 41741064.83677681
+        },
+        "iteration_duration": {
+            "avg": 4469.177638197184,
+            "min": 2949.535204,
+            "med": 4317.754289,
+            "max": 7824.016553,
+            "p(90)": 5756.537412,
+            "p(95)": 6031.5322955,
+            "p(99)": 6907.498921599997
+        },
+        "iterations": {
+            "count": 71,
+            "rate": 2.1539661439770166
+        },
+        "checks": {
+            "passes": 142,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "vus": {
+            "value": 3,
+            "min": 3,
+            "max": 10
+        },
+        "vus_max": {
+            "value": 10,
+            "min": 10,
+            "max": 10
+        },
+        "grpc_req_duration": {
+            "max": 6168.50182,
+            "p(90)": 3309.058765,
+            "p(95)": 3550.9034985,
+            "p(99)": 4975.178546899995,
+            "avg": 2196.301580267606,
+            "min": 1410.365051,
+            "med": 1948.708303
+        },
+        "data_sent": {
+            "count": 85629,
+            "rate": 2597.7741822902526
+        }
+    },
+    "root_group": {
+        "groups": {},
+        "checks": {
+                "status é OK": {
+                    "path": "::status é OK",
+                    "id": "95d95bafcf9fb306fffc6abef5732adc",
+                    "passes": 71,
+                    "fails": 0,
+                    "name": "status é OK"
+                },
+                "totalCount bate com o size solicitado": {
+                    "path": "::totalCount bate com o size solicitado",
+                    "id": "c8821b14f03712b6abc43c98f7e99f8b",
+                    "passes": 71,
+                    "fails": 0,
+                    "name": "totalCount bate com o size solicitado"
+                }
+            },
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e"
+    }
+}

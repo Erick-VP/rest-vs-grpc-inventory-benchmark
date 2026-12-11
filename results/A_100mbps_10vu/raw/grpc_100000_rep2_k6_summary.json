@@ -1,0 +1,74 @@
+{
+    "metrics": {
+        "iterations": {
+            "rate": 0.3714173603759512,
+            "count": 13
+        },
+        "checks": {
+            "passes": 26,
+            "fails": 0,
+            "thresholds": {
+                "rate==1": false
+            },
+            "value": 1
+        },
+        "vus": {
+            "min": 9,
+            "max": 10,
+            "value": 9
+        },
+        "vus_max": {
+            "value": 10,
+            "min": 10,
+            "max": 10
+        },
+        "grpc_req_duration": {
+            "p(95)": 20034.2864024,
+            "p(99)": 20108.65379168,
+            "avg": 16287.065608,
+            "min": 5498.969466,
+            "med": 19151.926971,
+            "max": 20127.245639,
+            "p(90)": 19970.0662588
+        },
+        "data_sent": {
+            "rate": 4917.280145715766,
+            "count": 172110
+        },
+        "data_received": {
+            "count": 362415737,
+            "rate": 10354422.799634228
+        },
+        "iteration_duration": {
+            "p(90)": 22540.853985,
+            "p(95)": 22566.3850276,
+            "p(99)": 22582.36245352,
+            "avg": 18536.305008076924,
+            "min": 6460.117512,
+            "med": 21980.199187,
+            "max": 22586.35681
+        }
+    },
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+                "status é OK": {
+                    "name": "status é OK",
+                    "path": "::status é OK",
+                    "id": "95d95bafcf9fb306fffc6abef5732adc",
+                    "passes": 13,
+                    "fails": 0
+                },
+                "totalCount bate com o size solicitado": {
+                    "name": "totalCount bate com o size solicitado",
+                    "path": "::totalCount bate com o size solicitado",
+                    "id": "c8821b14f03712b6abc43c98f7e99f8b",
+                    "passes": 13,
+                    "fails": 0
+                }
+            }
+    }
+}
